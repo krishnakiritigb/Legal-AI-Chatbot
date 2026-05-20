@@ -1,0 +1,13 @@
+pandas
+openai
+azure-storage-blob
+langchain
+PyPDF2
+spacy
+langchain_openai
+neo4j
+py2neo
+langchain_community
+neo4j-driver
+matplotlib
+django

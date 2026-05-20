@@ -1,0 +1,55 @@
+# Secrets and config
+chatApp/config.json
+.env
+.env.*
+!.env.example
+*.env
+
+# Django
+db.sqlite3
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary and uploaded files
+tempFiles/
+uploadedFiles/
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+chatbotapp/build/
+
+# Python environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Large data files - exclude datasets and trained models
+FinalProject/Custom_Ner/supreme_court_dataset/
+FinalProject/Custom_Ner/trained_models/
+FinalProject/Custom_Ner/test_dataset/
+
+# React build and lock files
+chatbotapp/build/
+chatbotapp/package-lock.json

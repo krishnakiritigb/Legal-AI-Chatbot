@@ -1,0 +1,7 @@
+{
+    "apikey1": "YOUR_OPENAI_API_KEY_HERE",
+    "apikey": "YOUR_OPENAI_API_KEY_BACKUP",
+    "uri": "bolt://localhost:7687",
+    "username": "neo4j",
+    "password": "YOUR_NEO4J_PASSWORD_HERE"
+}
